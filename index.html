@@ -18,7 +18,7 @@
     (function () {
       var t = null;
       try { t = localStorage.getItem('theme'); } catch (e) {}
-      if (!t) t = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      if (!t) t = 'light';
       document.documentElement.dataset.theme = t;
     })();
   </script>
@@ -39,13 +39,9 @@
     <nav aria-label="Primary">
       <ul class="nav-links">
         <li><a href="#experience">Experience</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#honors">Awards</a></li>
-        <li><a href="#trainings">Trainings</a></li>
         <li><a href="#work">Projects</a></li>
-        <li><a href="#writing">Writing</a></li>
-        <li><a href="#stack">Stack</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="#honors">Recognition</a></li>
+        <li><a href="#stack">Skills</a></li>
       </ul>
     </nav>
     <div class="nav-actions">
@@ -120,9 +116,9 @@
           <div class="tl-body">
             <h3>AI Engineer I <span class="org">Symbiosis Solutions</span></h3>
             <ul class="tl-points">
-              <li>Primary engineer on an omni-channel chatbot platform, responsible for its backend services, integrations and deployment.</li>
-              <li>Worked directly with clients to turn business ideas into deployed, production-ready products.</li>
-              <li>Owned features end to end, from gathering requirements through release.</li>
+              <li>Architected the core backend pipeline for an omnichannel chatbot for online businesses, taking it from prototype to production-ready in a month.</li>
+              <li>Evaluated frameworks and built efficient, maintainable backend implementations from the ground up.</li>
+              <li>Led requirement-gathering sessions, translating business needs into technical specifications.</li>
             </ul>
           </div>
         </li>
@@ -131,8 +127,8 @@
           <div class="tl-body">
             <h3>AI Intern <span class="org">CloudTech</span></h3>
             <ul class="tl-points">
-              <li>Built a text-to-SQL service that turns natural-language questions into queries against a relational database.</li>
-              <li>Built an insurance customer-support chatbot during a 3-month internship.</li>
+              <li>Designed and built an LLM-powered insurance chatbot using LangChain, replacing manual document lookups with natural-language responses for end users.</li>
+              <li>Developed a text-to-SQL assistant using LangChain, enabling users to query databases through natural language instead of writing SQL manually.</li>
             </ul>
           </div>
         </li>
@@ -140,7 +136,7 @@
           <span class="tl-date">Apr – Oct 2024</span>
           <div class="tl-body">
             <h3>Fellow <span class="org">Fusemachines</span></h3>
-            <p>Completed the Fusemachines Microdegree™ program through hands-on projects in Python and PyTorch, finishing with a team capstone project.</p>
+            <p>Built an NLP-based equation solver for middle-school students that solves one- and two-variable word problems with step-by-step explanations.</p>
           </div>
         </li>
       </ol>
@@ -179,43 +175,130 @@
       </div>
     </section>
 
+    <!-- WORK -->
+    <section class="section" id="work">
+      <div class="section-head reveal">
+        <span class="kicker">03 — Selected projects</span>
+        <h2>Things I've <em>built</em>.</h2>
+      </div>
+
+
+      <div class="bento">
+        <article class="card tint-teal reveal">
+          <div class="card-top">
+            <div class="card-meta"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5A1.5 1.5 0 0 1 4.5 7h2.2l1.6-2.2h7.4L17.3 7h2.2A1.5 1.5 0 0 1 21 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z"/><circle cx="12" cy="13" r="3.6"/><path d="M11 12.2a1.1 1.1 0 1 1 1.5 1c-.35.15-.5.4-.5.75"/><path d="M12 15.6h.01"/></svg></span></div>
+            <a class="card-link" href="https://github.com/Guche02/VQA-Voyager" target="_blank" rel="noopener" aria-label="VQA Voyager on GitHub">↗</a>
+          </div>
+          <h3>VQA Voyager</h3>
+          <p>A guide for cultural heritage sites. Snap a photo of an artifact, ask about it out loud, and hear the answer read back to you.</p>
+          <ul class="stack"><li>Python</li><li>Django</li><li>YOLOv8</li><li>Whisper</li></ul>
+        </article>
+        <article class="card tint-green reveal">
+          <div class="card-top">
+            <div class="card-meta"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18"/><path d="M4 16l5-5 4 3.5L20 7"/><path d="M15 7h5v5"/></svg></span></div>
+            <a class="card-link" href="https://github.com/Guche02/stock-analysis-AI" target="_blank" rel="noopener" aria-label="Stock Analysis AI on GitHub">↗</a>
+          </div>
+          <h3>Stock Analysis AI</h3>
+          <p>Keeps an eye on the Nepal stock market for you: it tracks live prices, gathers news about each company and flags unusual trading.</p>
+          <ul class="stack"><li>FastAPI</li><li>Next.js</li><li>PostgreSQL</li><li>Docker</li></ul>
+        </article>
+        <article class="card tint-gold reveal">
+          <div class="card-top">
+            <div class="card-meta"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 17.5 4 7V4h3l10.5 10.5"/><path d="m13 19 6-6"/><path d="m16 16 4 4"/><path d="m19 21 2-2"/></svg></span></div>
+            <a class="card-link" href="https://github.com/Guche02/kreeda-custom-quest-generator" target="_blank" rel="noopener" aria-label="Kreeda on GitHub">↗</a>
+          </div>
+          <h3>Kreeda</h3>
+          <p>Build, play and share your own fantasy quests, told like an animated story with AI-generated voices, sound effects and visuals.</p>
+          <ul class="stack"><li>React</li><li>TypeScript</li><li>FastAPI</li><li>ElevenLabs</li></ul>
+        </article>
+        <article class="card tint-accent reveal">
+          <div class="card-top">
+            <div class="card-meta"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="8" width="15" height="11" rx="3"/><path d="M12 8V5"/><circle cx="12" cy="4" r="1"/><path d="M9.5 12.5v1M14.5 12.5v1"/><path d="M10 16h4"/><path d="M2.5 12.5v2.5M21.5 12.5v2.5"/></svg></span></div>
+            <a class="card-link" href="https://github.com/Guche02/multi-tenant-agent-platform" target="_blank" rel="noopener" aria-label="Multi-tenant Agent Platform on GitHub">↗</a>
+          </div>
+          <h3>Multi-tenant Agent Platform</h3>
+          <p>One platform that gives every business its own AI assistant: a tea shop&#39;s takes and tracks orders, a wellness studio&#39;s books appointments, and each one&#39;s data stays private.</p>
+          <ul class="stack"><li>FastAPI</li><li>LlamaIndex</li><li>Supabase</li><li>Next.js</li></ul>
+        </article>
+      </div>
+
+      <div class="more reveal">
+        <a class="btn btn-ghost" href="https://github.com/Guche02?tab=repositories" target="_blank" rel="noopener">See all projects on GitHub ↗</a>
+      </div>
+    </section>
+
     <!-- AWARDS, SCHOLARSHIPS & CERTIFICATIONS -->
     <section class="section" id="honors">
       <div class="section-head reveal">
-        <span class="kicker">03 — Recognition</span>
-        <h2>Awards, scholarships &amp; <em>certifications</em>.</h2>
+        <span class="kicker">04 — Recognition</span>
+        <h2>Certifications, awards &amp; <em>scholarships</em>.</h2>
       </div>
-      <div class="honors-grid">
+      <h3 class="sub-head reveal">Certifications</h3>
+      <div class="honors-grid one-col">
         <div class="honor-card reveal">
-          <h3><span class="dot d1"></span>Awards</h3>
           <ul>
             <li>
-              <div class="honor-head"><h4>Winner, Dristi 3.0 Hackathon</h4><span class="honor-date">Jan 2025</span></div>
-              <span class="org">KEC IT Club</span>
-              <p>Won first place with a team of four.</p>
+              <div class="honor-head"><h4>NEC Registered Engineer</h4><span class="honor-date">2025</span></div>
+              <span class="org">Nepal Engineering Council</span>
+              <a class="honor-link" href="https://www.linkedin.com/in/looza-subedy-40642a266/overlay/Certifications/1822782851/treasury/?profileId=ACoAAEEz98YBa-2DxDbpVLjrPQzKGf3U5ea_C4o" target="_blank" rel="noopener">View credential ↗</a>
             </li>
           </ul>
         </div>
         <div class="honor-card reveal">
-          <h3><span class="dot d2"></span>Scholarships</h3>
+          <ul>
+            <li>
+              <div class="honor-head"><h4>Microdegree™ in Artificial Intelligence</h4><span class="honor-date">2024</span></div>
+              <span class="org">Fusemachines</span>
+              <a class="honor-link" href="https://www.linkedin.com/in/looza-subedy-40642a266/overlay/Certifications/184152784/treasury/?profileId=ACoAAEEz98YBa-2DxDbpVLjrPQzKGf3U5ea_C4o" target="_blank" rel="noopener">View credential ↗</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 class="sub-head reveal">Awards</h3>
+      <div class="honors-grid one-col">
+        <div class="honor-card tint-gold reveal">
+          <ul>
+            <li>
+              <div class="honor-head"><h4>Winner, Dristi 3.0 Hackathon</h4><span class="honor-date">Jan 2025</span></div>
+              <span class="org">KEC IT Club</span>
+              <p>Won first place with a team of four for a language and culture learning app that teaches non-resident Nepali kids the Nepali language and culture through fun, animated lessons.</p>
+              <a class="honor-link" href="https://lnkd.in/p/gFYrn3WN" target="_blank" rel="noopener">View post ↗</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 class="sub-head reveal">Scholarships</h3>
+      <div class="honors-grid one-col">
+        <div class="honor-card tint-green reveal">
           <ul>
             <li>
               <div class="honor-head"><h4>100% Scholarship, ANAIS 2024</h4><span class="honor-date">Nov 2024</span></div>
               <span class="org">NAAMII</span>
               <p>Full scholarship to the 5th Annual Nepal AI School, earned through its problem-solving series.</p>
+              <a class="honor-link" href="https://www.linkedin.com/in/looza-subedy-40642a266/overlay/Certifications/1372480186/treasury/?profileId=ACoAAEEz98YBa-2DxDbpVLjrPQzKGf3U5ea_C4o" target="_blank" rel="noopener">View credential ↗</a>
             </li>
           </ul>
         </div>
-        <div class="honor-card reveal">
-          <h3><span class="dot d3"></span>Certifications</h3>
+      </div>
+    </section>
+
+    <!-- PUBLICATIONS -->
+    <section class="section" id="publications">
+      <div class="section-head reveal">
+        <span class="kicker">05 — Publications</span>
+        <h2>Research I've <em>published</em>.</h2>
+      </div>
+      <div class="honors-grid one-col">
+        <div class="honor-card tint-teal reveal">
           <ul>
             <li>
-              <div class="honor-head"><h4>NEC Registered Engineer</h4><span class="honor-date">2025</span></div>
-              <span class="org">Nepal Engineering Council</span>
-            </li>
-            <li>
-              <div class="honor-head"><h4>Microdegree™ in Artificial Intelligence</h4><span class="honor-date">2024</span></div>
-              <span class="org">Fusemachines</span>
+              <div class="honor-head"><h4>SmartCal: Calorie Estimation of Local Nepali Cuisine with Deep Learning-Powered Food Detection</h4><span class="honor-date">2025</span></div>
+              <span class="org">KEC Journal of Science and Engineering, 9(1), 175–184</span>
+              <p>Estimates the calories in Nepali staples such as rice, lentils, spinach and boiled eggs from a camera photo, with a web app for tracking daily calorie targets and intake. Its food-detection model reached 99% accuracy (mAP50).</p>
+              <p>Co-authors: Arnab Manandhar, Chandan Kumar Pandit, Praches Acharya</p>
+              <a class="honor-link" href="https://doi.org/10.3126/kjse.v9i1.78384" target="_blank" rel="noopener">Read the paper ↗</a>
             </li>
           </ul>
         </div>
@@ -225,89 +308,44 @@
     <!-- TRAININGS -->
     <section class="section" id="trainings">
       <div class="section-head reveal">
-        <span class="kicker">04 — Trainings</span>
+        <span class="kicker">06 — Trainings</span>
         <h2>Learning &amp; <em>teaching</em>.</h2>
       </div>
-      <div class="honors-grid one-col">
-        <div class="honor-card reveal">
-          <h3><span class="dot d4"></span>Trainings delivered</h3>
+      <h3 class="sub-head reveal">Trainings delivered</h3>
+      <div class="honors-grid two-col">
+        <div class="honor-card tint-accent has-cover reveal">
+          <a class="honor-thumb" href="https://lnkd.in/p/gYv6j6-y" target="_blank" rel="noopener" aria-label="LinkedIn post about The RAG Blueprint bootcamp">
+            <img src="images/rag-blueprint.jpg" alt="Hackademia poster for The RAG Blueprint online bootcamp with Looza Subedy as mentor" width="800" height="1000" loading="lazy">
+          </a>
           <ul>
             <li>
               <div class="honor-head"><h4>Trainer, “The RAG Blueprint”</h4><span class="honor-date">Jan 2026</span></div>
               <span class="org">Hackademia</span>
               <p>Led a hands-on online session on building retrieval-augmented generation systems, from vector databases to validated answers.</p>
+              <a class="honor-link" href="https://lnkd.in/p/gYv6j6-y" target="_blank" rel="noopener">View post ↗</a>
             </li>
+          </ul>
+        </div>
+        <div class="honor-card tint-accent has-cover reveal">
+          <a class="honor-thumb" href="https://www.linkedin.com/feed/update/urn:li:activity:7381308612322877440/" target="_blank" rel="noopener" aria-label="LinkedIn post about the Intro to AI/ML program">
+            <img src="images/coesis-intro-ai-ml.jpg" alt="COESIS Intro to AI/ML poster featuring Looza Subedy as mentor" width="1080" height="1350" loading="lazy">
+          </a>
+          <ul>
             <li>
               <div class="honor-head"><h4>Mentor, Intro to AI/ML</h4><span class="honor-date">Oct 2025</span></div>
               <span class="org">COESIS</span>
               <p>Mentored a free 10-day hands-on program for beginner students.</p>
+              <a class="honor-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7381308612322877440/" target="_blank" rel="noopener">View post ↗</a>
             </li>
           </ul>
         </div>
       </div>
     </section>
 
-    <!-- WORK -->
-    <section class="section" id="work">
-      <div class="section-head reveal">
-        <span class="kicker">05 — Selected projects</span>
-        <h2>Things I've <em>built</em>.</h2>
-      </div>
-
-
-      <div class="bento">
-        <article class="card reveal">
-          <div class="card-top">
-            <span class="tag">Final-year project</span>
-            <a class="card-link" href="https://github.com/Guche02/VQA-Voyager" target="_blank" rel="noopener" aria-label="VQA Voyager on GitHub">↗</a>
-          </div>
-          <h3>VQA Voyager</h3>
-          <p>A Django web app for exploring cultural heritage sites. Visitors photograph an artifact and ask about it by voice, then get an answer on screen and read aloud.
-            Built with an MVC structure and modular code, with <strong>conversation sessions stored in MySQL</strong> and a responsive Jinja and W3.CSS interface.</p>
-          <ul class="stack"><li>Django</li><li>Python</li><li>MySQL</li><li>Jinja2</li><li>YOLOv8</li><li>Whisper</li></ul>
-        </article>
-        <article class="card reveal">
-          <div class="card-top">
-            <span class="tag">Full-stack</span>
-            <a class="card-link" href="https://github.com/Guche02/stock-analysis-AI" target="_blank" rel="noopener" aria-label="Stock Analysis AI on GitHub">↗</a>
-          </div>
-          <h3>Stock Analysis AI</h3>
-          <p>Market-intelligence app for NEPSE stocks. <strong>Celery workers</strong> sync live prices and crawl news into PostgreSQL.
-            A weighted keyword and embedding scorer tags articles to companies, and rolling VWAP and volume checks flag anomalies.
-            The FastAPI backend and Next.js frontend run as a single Docker Compose stack.</p>
-          <ul class="stack"><li>FastAPI</li><li>Next.js</li><li>Celery</li><li>Redis</li><li>PostgreSQL</li><li>Docker</li></ul>
-        </article>
-        <article class="card reveal">
-          <div class="card-top">
-            <span class="tag">Web app</span>
-            <a class="card-link" href="https://github.com/Guche02/kreeda-custom-quest-generator" target="_blank" rel="noopener" aria-label="Kreeda on GitHub">↗</a>
-          </div>
-          <h3>Kreeda</h3>
-          <p>A cinematic, visual-novel-style platform for building, playing and sharing fantasy quests. It has a <strong>step-by-step quest builder</strong>
-            in a React and TypeScript frontend, and a FastAPI backend that caches the sound effects, voices and visuals generated through the ElevenLabs API.</p>
-          <ul class="stack"><li>React</li><li>TypeScript</li><li>Vite</li><li>FastAPI</li><li>ElevenLabs API</li></ul>
-        </article>
-        <!-- TODO: placeholder, fill in Saarthi description, stack and link -->
-        <article class="card reveal">
-          <div class="card-top">
-            <span class="tag">Project</span>
-          </div>
-          <h3>Saarthi</h3>
-          <p>Project details coming soon.</p>
-          <ul class="stack"><li>Coming soon</li></ul>
-        </article>
-      </div>
-
-      <div class="more reveal">
-        <a class="btn btn-ghost" href="https://github.com/Guche02?tab=repositories" target="_blank" rel="noopener">See all projects on GitHub ↗</a>
-      </div>
-    </section>
-
-
     <!-- WRITING -->
     <section class="section" id="writing">
       <div class="section-head reveal">
-        <span class="kicker">06 — Writing</span>
+        <span class="kicker">07 — Writing</span>
         <h2>Sharing <em>what I learn</em>.</h2>
       </div>
       <div class="posts">
@@ -332,25 +370,41 @@
     <!-- STACK -->
     <section class="section" id="stack">
       <div class="section-head reveal">
-        <span class="kicker">07 — Toolkit</span>
+        <span class="kicker">08 — Toolkit</span>
         <h2>What I <em>work with</em>.</h2>
       </div>
       <div class="stack-grid">
-        <div class="stack-card reveal">
-          <h3><span class="dot d1"></span>Languages</h3>
-          <ul><li>Python</li><li>TypeScript</li><li>JavaScript</li><li>C++</li><li>SQL</li></ul>
+        <div class="stack-card tint-accent reveal">
+          <h3><span class="dot"></span>Languages</h3>
+          <ul><li>Python (primary)</li><li>TypeScript</li><li>SQL</li></ul>
         </div>
-        <div class="stack-card reveal">
-          <h3><span class="dot d2"></span>Backend &amp; Frontend</h3>
-          <ul><li>FastAPI</li><li>Django · Flask</li><li>Celery · Redis</li><li>REST APIs</li><li>React · Next.js</li><li>Vite</li></ul>
+        <div class="stack-card tint-teal reveal">
+          <h3><span class="dot"></span>Backend</h3>
+          <ul><li>FastAPI</li><li>Flask</li><li>Pydantic</li><li>Celery</li><li>Redis</li><li>Streamlit</li></ul>
         </div>
-        <div class="stack-card reveal">
-          <h3><span class="dot d3"></span>Databases</h3>
-          <ul><li>PostgreSQL</li><li>MySQL</li><li>MongoDB</li><li>Qdrant · ChromaDB</li><li>Pandas · NumPy</li></ul>
+        <div class="stack-card tint-green reveal">
+          <h3><span class="dot"></span>Data stores</h3>
+          <ul><li>PostgreSQL</li><li>MySQL</li><li>MongoDB</li><li>ChromaDB</li><li>Pinecone</li><li>Qdrant</li></ul>
         </div>
-        <div class="stack-card reveal">
-          <h3><span class="dot d4"></span>DevOps &amp; Tools</h3>
-          <ul><li>Docker</li><li>AWS</li><li>Git · GitHub</li><li>LLM APIs · LangChain</li><li>PyTorch</li></ul>
+        <div class="stack-card tint-gold reveal">
+          <h3><span class="dot"></span>Cloud &amp; DevOps</h3>
+          <ul><li>AWS (Bedrock, S3, Lambda, Cognito, EC2)</li><li>GCP</li><li>Docker</li><li>CI/CD</li><li>Git</li><li>Linux</li></ul>
+        </div>
+        <div class="stack-card tint-accent reveal">
+          <h3><span class="dot"></span>GenAI &amp; agents</h3>
+          <ul><li>RAG</li><li>Agentic AI</li><li>Multi-agent systems</li><li>MCP</li><li>Semantic search</li><li>Autonomous agents (OpenClaw, Hermes, Claude Code)</li></ul>
+        </div>
+        <div class="stack-card tint-gold reveal">
+          <h3><span class="dot"></span>Agent frameworks</h3>
+          <ul><li>LangChain</li><li>LangGraph</li><li>CrewAI</li><li>LlamaIndex</li><li>n8n</li></ul>
+        </div>
+        <div class="stack-card tint-teal reveal">
+          <h3><span class="dot"></span>ML &amp; CV</h3>
+          <ul><li>PyTorch</li><li>Hugging Face Transformers</li><li>scikit-learn</li><li>YOLOv8</li><li>Pandas</li><li>NumPy</li></ul>
+        </div>
+        <div class="stack-card tint-green reveal">
+          <h3><span class="dot"></span>LLM evaluation &amp; observability</h3>
+          <ul><li>Ragas</li><li>DeepEval</li><li>Arize Phoenix</li><li>Weights &amp; Biases</li></ul>
         </div>
       </div>
     </section>
@@ -358,7 +412,7 @@
     <!-- CONTACT -->
     <section class="section contact" id="contact">
       <div class="contact-card reveal">
-        <span class="kicker">08 — Contact</span>
+        <span class="kicker">09 — Contact</span>
         <h2>Have an idea worth <em>building</em>?</h2>
         <p>I'm open to software engineering roles, especially backend and full-stack, as well as collaborations and interesting problems. LinkedIn is the quickest way to reach me.</p>
         <div class="cta">
